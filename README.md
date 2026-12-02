@@ -1,2 +1,1 @@
-# data-table
-Filter, sort, and paginate a local dataset.
+https://gskar.github.io/data-table/
